@@ -1,0 +1,45 @@
+/* ----------------nav ------------------*/
+
+.nav {
+  padding-top: 5rem;
+  margin-bottom: 5rem;
+}
+
+.nav-row {
+  display: grid;
+  align-items: center;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+.nav__list {
+}
+
+.nav-list {
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 2.5rem;
+  line-height: 156%;
+  color: var(--333333);
+}
+
+.nav__logo {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+
+.nav__btn {
+  display: flex;
+  justify-content: end;
+}
+
+.nav-list__item {
+}
+
+.nav-list__link {
+  color: var(--333333);
+}

@@ -1,0 +1,163 @@
+/* ----------------header---------------- */
+
+.header {
+  margin-bottom: 9rem;
+  background-color: rgba(255, 255, 0, 0.403);
+}
+
+.header__grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: 15rem auto 15rem;
+  gap: 3rem;
+  align-items: end;
+}
+
+.header__round-text {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+}
+
+.scroll-text {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+
+  gap: 1.5rem;
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 2rem;
+  line-height: 200%;
+  color: var(--333333);
+
+  padding-bottom: 27rem;
+}
+
+.scroll-text::before {
+  content: "";
+  display: block;
+
+  width: 0.7rem;
+  height: 0.7rem;
+  background-color: #333;
+  border-radius: 50%;
+}
+
+.scroll-text__bullet-right {
+  flex-direction: row-reverse;
+}
+
+.header__content {
+  padding-top: 21rem;
+}
+
+.header-img-wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  margin-bottom: 4.1rem;
+}
+
+.header-img-wrapper::before {
+  content: "";
+
+  display: block;
+  width: 4.5rem;
+  height: 7.5rem;
+
+  position: absolute;
+  left: 10rem;
+  bottom: 30rem;
+
+  transform: translateX(-100%);
+
+  background-image: url(./../img/svg/star-medium.svg);
+  background-repeat: no-repeat;
+}
+
+.header-img-wrapper::after {
+  content: "";
+
+  display: block;
+  width: 4rem;
+  height: 6.5rem;
+
+  position: absolute;
+  right: 10rem;
+  top: 6rem;
+
+  transform: translateX(-100%);
+
+  background-image: url(./../img/svg/star-small.svg);
+  background-repeat: no-repeat;
+}
+
+.header-img {
+  position: relative;
+  width: 53.4rem;
+  height: 80.2rem;
+  border-radius: 50rem;
+  overflow: hidden;
+}
+
+.header-img::after {
+  content: "";
+  display: block;
+
+  background-image: linear-gradient(
+    360deg,
+    #2c2c2c -20%,
+    rgba(217, 217, 217, 0) 50%
+  );
+
+  mix-blend-mode: multiply;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.header-title {
+  font-family: var(--second-family);
+  font-weight: 500;
+  font-size: 8rem;
+  line-height: 91%;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  text-align: center;
+  color: var(--333333);
+}
+
+.header-title--img {
+  color: #fff;
+
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  z-index: 9;
+
+  width: 90.6rem;
+  transform: translate(-50%, -3rem);
+}
+
+.header-title--black {
+  position: absolute;
+  bottom: 3rem;
+}
+
+.header__desc {
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 3rem;
+  line-height: 200%;
+  text-align: center;
+  color: var(--333333);
+
+  max-width: 83rem;
+  margin: 0 auto;
+}

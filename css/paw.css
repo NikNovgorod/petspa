@@ -1,0 +1,40 @@
+.paw {
+  background-color: rgba(255, 255, 0, 0.403);
+  padding: 2rem 0;
+}
+
+.paw-title {
+  font-family: var(--second-family);
+  font-weight: 700;
+  font-size: 4rem;
+  line-height: 167%;
+  color: #000;
+}
+
+.paw-list {
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 3rem;
+  line-height: 200%;
+  color: #000;
+}
+
+.paw-list li {
+  position: relative;
+  padding-left: 2rem;
+}
+
+.paw-list li::before {
+  content: "";
+
+  position: absolute;
+  left: 1rem;
+  top: 1rem;
+  width: 3.2rem;
+  height: 3.2rem;
+
+  transform: translate(-100%, 0%);
+
+  background-image: url("./../img/svg/paw-bullet.svg");
+  background-repeat: no-repeat;
+}

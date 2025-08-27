@@ -1,0 +1,23 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+
+@import url(https://fonts.googleapis.com/css?family=Nunito:200,300,regular,500,600,700,800,900,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+
+@import url(https://fonts.googleapis.com/css?family=Michroma:regular);
+
+/* Base */
+@import "./reset.css";
+@import "./vars.css";
+@import "./base.css";
+
+/* -----------------Blocks------------------ */
+@import "./btn.css";
+
+/* -------------------Sections----------------*/
+@import "./nav.css";
+@import "./header.css";
+@import "./happytreatdog.css";
+@import "./servicepics.css";
+@import "./paw.css";
+@import "./slider.css";
+@import "./section-pane-footer.css";
+@import "./footer.css";
